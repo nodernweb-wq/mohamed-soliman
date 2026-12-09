@@ -20,7 +20,7 @@ export const SITE = {
 };
 
 export const CONTACT = {
-  whatsapp: "https://wa.me/201000000000", 
+  whatsapp: "https://wa.me/201000000000", // TODO: WhatsApp link
   email: "hello@example.com", // TODO
 };
 
@@ -121,7 +121,7 @@ export const FILMS = {
     title: "",
     duration: "",
     cover: `/Videos/${i + 1}.webp`,
-    video: `/Videos/${i + 1}.mp4`,
+    video: `/Videos/${i + 1}.MP4`,
   })),
 };
 
