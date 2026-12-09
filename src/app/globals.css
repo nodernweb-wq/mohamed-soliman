@@ -27,21 +27,21 @@ body { background: #0a0d0a; color: #ece6da; -webkit-font-smoothing: antialiased;
 @supports (animation-timeline: scroll()) { .site-head { animation: head-solid linear both; animation-timeline: scroll(); animation-range: 0 120px; } }
 
 /* motion (CSS only) */
-@keyframes up { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: none; } }
-@keyframes zoom { from { transform: scale(1.08); } to { transform: scale(1); } }
+@keyframes up { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+@keyframes zoom { from { transform: scale(1.04); opacity: .4; } to { transform: scale(1); opacity: 1; } }
 @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
 @keyframes drip { 0% { transform: scaleY(0); transform-origin: top; } 50% { transform: scaleY(1); transform-origin: top; } 51% { transform-origin: bottom; } 100% { transform: scaleY(0); transform-origin: bottom; } }
 @keyframes marquee { to { transform: translate3d(-50%, 0, 0); } }
-.up { animation: up .9s cubic-bezier(.16,1,.3,1) both; animation-delay: calc(var(--i, 0) * 110ms + 120ms); }
-.hero-img { animation: zoom 2.4s cubic-bezier(.16,1,.3,1) both; }
+.up { animation: up .5s cubic-bezier(.22,1,.36,1) both; animation-delay: calc(var(--i, 0) * 55ms + 30ms); will-change: transform, opacity; }
+.hero-img { animation: zoom 1s cubic-bezier(.22,1,.36,1) both; will-change: transform; }
 .drip { animation: drip 2.2s ease-in-out infinite; }
 .marquee { display: flex; width: max-content; animation: marquee 40s linear infinite; }
 .marquee:hover { animation-play-state: paused; }
 @supports (animation-timeline: view()) {
-  .rv, .pop { animation: up linear both; animation-timeline: view(); animation-range: entry 0% entry 45%; }
-  .pop { animation-range: entry 0% entry 60%; }
+  .rv, .pop { animation: up linear both; animation-timeline: view(); animation-range: entry 0% entry 30%; }
+  .pop { animation-range: entry 0% entry 40%; }
 }
-@supports not (animation-timeline: view()) { .rv, .pop { animation: up .8s ease both; } }
+@supports not (animation-timeline: view()) { .rv, .pop { animation: up .5s ease both; } }
 
 dialog.dlg { border: 0; padding: 0; max-width: none; max-height: none; background: transparent; color: inherit; }
 dialog.dlg::backdrop { background: rgba(4,6,4,.86); backdrop-filter: blur(4px); }
@@ -58,3 +58,12 @@ dialog.dlg[open] { animation: fade .3s ease both; }
 .adm ::selection { background: #d4a84c; color: #402818; }
 .adm .btn { height: 3rem; border-radius: 1rem; padding: 0 1.25rem; font-size: 15.5px; font-weight: 600; letter-spacing: 0; text-transform: none; }
 .adm .btn-clay { background: #8a5830; color: #f7f0e3; }
+
+/* floating buttons: hidden over the hero, shown after it (CSS scroll-driven) */
+.fabs { position: fixed; right: 16px; bottom: 16px; z-index: 40; display: flex; gap: 10px; }
+.fab { display: grid; place-items: center; width: 52px; height: 52px; border-radius: 9999px; box-shadow: 0 8px 24px rgba(0,0,0,.4); transition: transform .2s; }
+.fab:hover { transform: translateY(-2px); }
+@supports (animation-timeline: scroll()) {
+  .fabs { animation: fab-in linear both; animation-timeline: scroll(); animation-range: 55svh 80svh; }
+  @keyframes fab-in { from { opacity: 0; transform: translateY(16px); pointer-events: none; visibility: hidden; } to { opacity: 1; transform: none; visibility: visible; } }
+}

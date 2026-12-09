@@ -10,6 +10,7 @@ const P = {
   tiktok: <path d="M16 4c.3 2.2 1.7 3.8 4 4v3.2c-1.5 0-2.9-.5-4-1.3V15a6 6 0 1 1-6-6v3.3a2.8 2.8 0 1 0 2.8 2.7V4z" fill="currentColor" stroke="none" />,
   linkedin: <path d="M4 9h4v11H4zM6 4a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM10 9h4v1.6c.6-1 1.8-1.9 3.5-1.9 3 0 3.5 2 3.5 4.6V20h-4v-5.8c0-1.3 0-2.6-1.6-2.6S14 13 14 14.2V20h-4z" fill="currentColor" stroke="none" />,
   drive: <path d="M8.5 3h7l6.200 10.700h-7zM8.500 3 2.300 13.700l3.500 6L12 9zM5.800 19.700h12.400l3.500-6H9.300z" fill="currentColor" stroke="none" />,
+  up: <path d="M12 19V5M6 11l6-6 6 6" />,
   arrow: <path d="M5 12h14M13 6l6 6-6 6" />,
   menu: <path d="M4 7h16M4 12h16M4 17h16" />,
   close: <path d="M6 6l12 12M18 6 6 18" />,

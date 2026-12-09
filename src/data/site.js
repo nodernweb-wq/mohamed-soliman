@@ -20,7 +20,7 @@ export const SITE = {
 };
 
 export const CONTACT = {
-  whatsapp: "https://wa.me/201000000000", // TODO: WhatsApp link
+  whatsapp: "https://wa.me/201000000000", 
   email: "hello@example.com", // TODO
 };
 

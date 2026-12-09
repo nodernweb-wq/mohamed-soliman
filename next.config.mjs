@@ -33,7 +33,7 @@ export default {
     formats: ["image/avif", "image/webp"],
     deviceSizes: [360, 414, 640, 828, 1080, 1440, 1920],
     minimumCacheTTL: 31536000, // cache optimized images for a year => fewer re-optimizations
-    qualities: [60, 68, 70, 72, 75],
+    qualities: [60, 68, 70, 72, 75, 80, 82, 85, 90],
     remotePatterns: [
       { protocol: "https", hostname: "*.r2.dev", pathname: "/**" },
       ...(R2
