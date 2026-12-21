@@ -5,7 +5,7 @@
 // ============================================================
 
 export const SITE = {
-  url: (process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000").replace(/\/$/, ""),
+  url: "https://mohamed-soliman-modal.vercel.app/",
   name: "Mohamed Soliman",
   role: "Fashion Model · Content Creator · TV Presenter",
   title: "Mohamed Soliman | Fashion Model, Content Creator & TV Presenter in Cairo",
